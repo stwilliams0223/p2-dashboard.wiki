@@ -1,12 +1,14 @@
 ## What are their problems?
 * too many logins
-* no true singular portal
-* too complex.  Needs better content structure
+* customized organization.  What's the importance?  hierarchy.
+* Switch welcome with student page or get rid of welcome page altogether
+* Design aesthetics of student page
+
 
 ## Define hierarchy of needs/wants?
 
-* Registration for classes
-* Canvas
+* have what's important 'at a glance'
+* 
 * Account Access
 
 
